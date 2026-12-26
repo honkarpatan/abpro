@@ -1,0 +1,18 @@
+{
+  "_comment": "S2/S3: Populate verified SHA-256 hashes from official upstream release pages before enabling unattended downloads. Setup refuses unpinned downloads unless the user explicitly sets allowUnverifiedDownloads.",
+  "gradle-8.7-bin.zip": {
+    "url": "https://services.gradle.org/distributions/gradle-8.7-bin.zip",
+    "sha256": "",
+    "source": "https://gradle.org/release-checksums/"
+  },
+  "commandlinetools-linux-11076708_latest.zip": {
+    "url": "https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip",
+    "sha256": "",
+    "source": "https://developer.android.com/studio#command-line-tools-only"
+  },
+  "aapt2-linux-arm64": {
+    "url": "",
+    "sha256": "",
+    "source": "Pin an immutable release tag URL and SHA-256 (do not use mutable refs/heads/main)."
+  }
+}

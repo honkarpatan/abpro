@@ -1,0 +1,22 @@
+{
+  "7.0": { "minGradle": "7.0", "minJdk": "11" },
+  "7.1": { "minGradle": "7.2", "minJdk": "11" },
+  "7.2": { "minGradle": "7.3.3", "minJdk": "11" },
+  "7.3": { "minGradle": "7.4", "minJdk": "11" },
+  "7.4": { "minGradle": "7.5", "minJdk": "11" },
+  "8.0": { "minGradle": "8.0", "minJdk": "17" },
+  "8.1": { "minGradle": "8.0", "minJdk": "17" },
+  "8.2": { "minGradle": "8.2", "minJdk": "17" },
+  "8.3": { "minGradle": "8.4", "minJdk": "17" },
+  "8.4": { "minGradle": "8.4", "minJdk": "17" },
+  "8.5": { "minGradle": "8.6", "minJdk": "17" },
+  "8.6": { "minGradle": "8.6", "minJdk": "17" },
+  "8.7": { "minGradle": "8.9", "minJdk": "17" },
+  "8.8": { "minGradle": "8.10.2", "minJdk": "17" },
+  "8.9": { "minGradle": "8.11.1", "minJdk": "17" },
+  "8.10": { "minGradle": "8.11.1", "minJdk": "17" },
+  "8.11": { "minGradle": "8.13", "minJdk": "17" },
+  "8.12": { "minGradle": "8.13", "minJdk": "17" },
+  "8.13": { "minGradle": "8.13", "minJdk": "17" },
+  "9.0": { "minGradle": "9.1.0", "minJdk": "17" }
+}

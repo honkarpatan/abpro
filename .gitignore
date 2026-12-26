@@ -1,0 +1,26 @@
+# Build artifacts & dependencies
+dist
+dist/
+dist.zip
+node_modules
+node_modules/
+/bundle/
+xhlp
+xhlp-old
+
+# Local logs & caches
+build_log.txt
+*.log
+.xhlp-cache/
+
+# Keys, certificates, keystores & env secrets
+.devServer/server.key
+.devServer/server.crt
+*.jks
+*.keystore
+*.p12
+*.pfx
+keystore.properties
+.env
+.env.*
+!.env.example
